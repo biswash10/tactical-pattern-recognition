@@ -39,7 +39,5 @@ Each event includes:
 Only one match and one team are analysed to allow for **focused tactical depth**
 rather than broad statistical comparison.
 
----
 
-## Project Structure
 
